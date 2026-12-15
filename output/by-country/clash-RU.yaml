@@ -6,58 +6,53 @@ log-level: info
 proxies:
 - name: 🇷🇺 俄罗斯 (Russia) 01 - xiaohe
   type: vless
-  server: cedar74.tidecanvas.top
+  server: api.14887277.xyz
   port: 443
-  uuid: ac1b4994-a9db-4b34-a5d6-70fcd0591b0a
+  uuid: 00000000-0000-0001-0000-000000000000
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: cedar74.tidecanvas.top
+  servername: bioton-trade.ru
   network: ws
   ws-opts:
-    path: /api/wash/v74-de
+    path: /session-ws
     headers:
-      Host: cedar74.tidecanvas.top
+      Host: fade.api.14887277.xyz
 - name: 🇷🇺 俄罗斯 (Russia) 02 - xiaohe
   type: vless
-  server: 46.243.234.230
-  port: 2053
-  uuid: ecf8ecaa-2a11-43ac-93fb-8b02a11f4668
+  server: 185.86.147.204
+  port: 14443
+  uuid: 95967c4e-f3ed-441c-b593-1b1e70f6154a
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: burstwe.net
+  servername: ras.rtkdvbr.cc
   network: ws
   ws-opts:
-    path: /api/v2/events?ed#Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET
+    path: /euapws
     headers:
-      Host: burstwe.net
+      Host: ras.rtkdvbr.cc
 - name: 🇷🇺 俄罗斯 (Russia) 03 - xiaohe
   type: vless
-  server: ridge79.nookandladle.xyz
+  server: api.14887277.xyz
   port: 443
-  uuid: ac1b4994-a9db-4b34-a5d6-70fcd0591b0a
+  uuid: aaae4a69-4dfa-0001-87e7-c65107bdca05
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ridge79.nookandladle.xyz
+  servername: bioton-trade.ru
   network: ws
   ws-opts:
-    path: /api/ridge/r79-nl
+    path: /session-ws
     headers:
-      Host: ridge79.nookandladle.xyz
+      Host: fade.api.14887277.xyz
 - name: 🇷🇺 俄罗斯 (Russia) 04 - xiaohe
-  type: vless
-  server: 45.15.179.54
-  port: 443
-  uuid: 891f0db1-7a8c-40b5-9c47-39f540e12c64
+  type: ss
+  server: 130.49.189.158
+  port: 43558
+  cipher: chacha20-ietf-poly1305
+  password: LNc9h/4NA9Q6ZHNeYHoT5X/fR9aoE9KQR1SWhVDHBog=
   udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo
-  servername: bdc5a0t.lt4.h1clayd.click
-  client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
   type: select
