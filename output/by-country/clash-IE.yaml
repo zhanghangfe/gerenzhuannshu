@@ -12,6 +12,13 @@ proxies:
   password: EBR89GTXOv0eyVUx
   udp: true
 - name: 🇮🇪 IE 02 - xiaohe
+  type: ss
+  server: 168.63.59.158
+  port: 443
+  cipher: chacha20-ietf-poly1305
+  password: EBR89GTXOv0eyVUx
+  udp: true
+- name: 🇮🇪 IE 03 - xiaohe
   type: vmess
   server: 151.245.149.15
   port: 11371
@@ -22,13 +29,6 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: 151.245.149.15
-- name: 🇮🇪 IE 03 - xiaohe
-  type: ss
-  server: 168.63.59.158
-  port: 443
-  cipher: chacha20-ietf-poly1305
-  password: EBR89GTXOv0eyVUx
-  udp: true
 - name: 🇮🇪 IE 04 - xiaohe
   type: ss
   server: 151.245.149.18
